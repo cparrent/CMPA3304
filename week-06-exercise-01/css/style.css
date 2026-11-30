@@ -5,7 +5,7 @@
 }
 
 body {
-  font-family: "Times New Roman", serif;
+  font-family: Arial, san-serif;
   font-size: 16px;
   line-height: 2;
   color: #111111;
@@ -24,10 +24,10 @@ main {
 }
 
 h1 {
-  font-size: 3.75rem;
+  font-size: 2.75rem;
   font-weight: normal;
   line-height: 1em;
-  letter-spacing: -0.25rem;
+  letter-spacing: -0.08rem;
   text-align: center;
   margin-bottom: 24px;
   padding-bottom: 48px;
@@ -57,12 +57,12 @@ li {
 }
 
 a {
-  color: #0066CC;
+  color: #245b88;
   text-decoration: underline;
 }
 
 a:hover {
-  color: #004499;
+  color: #142b45;
 }
 
 code {
@@ -92,15 +92,15 @@ code {
 .nav-simple a {
   display: block;
   padding: 8px 16px;
-  color: #0066CC;
+  color: #245b88;
   text-decoration: none;
-  background-color: #fafafa;
+  background-color: #f1f5f9;
   border: 1px solid rgba(0, 0, 0, 0.25);
   transition: background-color 0.3s ease, color 0.3s ease;
 }
 
 .nav-simple a:hover {
-  background-color: #0066CC;
+  background-color: #245b88;
   color: #ffffff;
 }
 
@@ -113,7 +113,7 @@ code {
   top: 0;
   left: 0;
   right: 0;
-  background-color: #333333;
+  background-color: #142b45;
   padding: 0 32px;
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
   z-index: 1000;
@@ -140,22 +140,59 @@ code {
 }
 
 .nav-horizontal a:hover {
-  color: #0066CC;
+  color: #b9ddff;
 }
 
 .nav-horizontal+main {
   margin-top: 80px;
 }
 
-.nav-custom {}
+.nav-custom {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  background-color: #e8eef5;
+  padding: 16px;  
+}
 
-.nav-custom ul {}
+.nav-custom ul {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
 
-.nav-custom li {}
+.nav-custom li {
+  margin: 0;
+}
 
-.nav-custom a {}
+.nav-custom a {
+  display: block;
+  padding: 8px 18px;
+  border: 1px solid #142b45;
+  border-radius: 24px;
+  background-color: white;
+  color: #142b45;
+  text-decoration: none;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+.nav-custom a:hover {
+  background-color: #142b45;
+  color: white;
+}
 
-.nav-custom a:hover {}
+.nav-custom+main {
+  margin-top: 90px;
+}
+
+.nav-simple a {
+  border-radius: 6px;
+}
+
 
 @media (width >=480px) {}
 
