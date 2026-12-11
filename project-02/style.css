@@ -1,0 +1,257 @@
+/* Project 02 - Clayton Parrent */
+/* Professional Portfolio */
+
+/* ==========================
+   01. Design Variables
+   ========================== */
+
+:root {
+    --navy: #101d2b;
+    --steel: #344b5e;
+    --brass: #b69a62;
+    --ivory: #f4f1ea;
+    --charcoal: #24282d;
+    --white: #ffffff;
+
+}
+
+/* ==========================
+   02. Global Styles
+   ========================== */
+
+* {
+    box-sizing: border-box;
+
+}
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: var(--ivory);
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+    height: auto;
+}
+
+/* ==========================
+   03. Header and Navigation
+   ========================== */
+
+.site-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 24px;
+    padding: 20px 6%;
+    background-color: var(--navy);
+    color: var(--ivory);
+    border-bottom: 1px solid var(--steel);
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+}
+
+.monogram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    border: 2px solid var(--brass);
+    color: var(--brass);
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.brand-name {
+    font-size: 14px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+.main-nav {
+    display: flex;
+    gap: 28px;
+}
+
+.main-nav a {
+    padding: 8px 0;
+    font-size: 13px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    border-bottom: 2px solid transparent;
+    transition: color 0.3s ease,
+    border-color 0.3s ease
+}
+
+.main-nav a:hover,
+.main-nav a[aria-current="page"] {
+    color: var(--brass);
+    border-bottom-color: var(--brass);
+}
+
+a:focus-visible {
+    outline: 2px solid var (--brass);
+    outline-offset: 5px;
+}
+
+/* ==========================
+   04. Homepage Hero
+   ========================== */
+
+.hero {
+    display: flex;
+    align-items: center;
+    min-height: 560px;
+    padding: 80px 8%;
+    background-color: var(--navy);
+    color: var(--ivory);
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.eyebrow {
+    color: var(--brass);
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 24px;
+}
+
+.hero h1 {
+    font-size: clamp(64px, 9vw, 130px);
+    line-height: 0.95;
+    letter-spacing: -3px;
+    text-transform: uppercase;
+    margin-bottom: 28px;
+}
+
+.hero h1 span {
+    color: var(--brass);
+}
+
+.hero-tagline {
+    font-size: 24px;
+    font-weight: bold;
+    border-left: 3px solid var(--brass);
+    padding-left: 16px;
+}
+
+.hero-description {
+    max-width: 480px;
+    color: #c5cdd4;
+    font-size: 17px;
+    margin-bottom: 32px;
+}
+
+.primary-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: var(--brass);
+    color: var(--navy);
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.3s ease;
+}
+
+.primary-button:hover {
+    background-color: var(--ivory);
+    transform: translateY(-3px);
+}
+
+/* ==========================
+   05. Footer
+   ========================== */
+
+.site-footer {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    padding: 24px 6%;
+    background-color: var(--navy);
+    color: var(--ivory);
+    border-top: 1px solid var(--steel);
+    font-size: 13px;
+}
+
+.site-footer p {
+    margin: 0;
+}
+
+/* ==========================
+   06. Responsive Design
+   ========================== */
+
+@media (768px <= width < 1024px) {
+    .site-header {
+        padding: 20px 4%;
+    }
+
+    .main-nav {
+        gap: 18px;
+    }
+
+    .hero {
+        padding: 60px 6%;
+    }
+}
+
+@media (width < 768px) {
+    .site-header {
+        flex-direction: column;
+        gap: 16px
+    }
+
+    .main-nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .hero {
+        min-height: auto;
+        padding: 60px 6%;
+    }
+
+    .hero h1 {
+        font-size: clamp(44px, 11vw, 80px);
+        letter-spacing: -1px;
+    }
+
+    .hero-tagline {
+        font-size: 20px;
+    }
+
+    .eyebrow {
+        font-size: 10px;
+        letter-spacing: 2px;
+    }
+
+    .site-footer {
+        flex-direction: column;
+        gap: 8px;
+        text-align: center;
+    }
+}
