@@ -391,3 +391,945 @@ a:focus-visible {
         border-bottom: none;
     }
 }
+
+/* ==========================
+   09. Professional Background
+   ========================== */
+
+.background-section {
+    display: grid;
+    grid-template-columns: 0.85fr 1.15fr;
+    align-items: center;
+    gap: 8%;
+    padding: 100px 8%;
+    background-color: var(--ivory);
+    color: var(--navy);
+}
+
+.service-photo {
+    position: relative;
+    margin: 0;
+    padding: 16px;
+    border: 1px solid var(--brass);
+}
+
+.service-photo img {
+    width: 100%;
+    height: 440px;
+    object-fit: cover;
+    object-position: center top;
+}
+
+.photo-index {
+    position: absolute;
+    top: 30px;
+    left: 0;
+    padding: 10px 20px;
+    background-color: var(--navy);
+    color: var(--ivory);
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.service-photo figcaption {
+    padding-top: 14px;
+    color: var(--steel);
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.section-label {
+    color: #80683c;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 3px;
+    margin-bottom: 20px;
+}
+
+.background-content h2 {
+    font-size: clamp(32px, 4vw, 60px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.section-line {
+    display: block;
+    width: 60px;
+    height: 3px;
+    background-color: var(--brass);
+    margin-bottom: 28px;
+}
+
+.background-content p:not(.section-label) {
+    color: var(--steel);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.text-link {
+    display: inline-block;
+    color: #80683c;
+    font-size: 13px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding-bottom: 6px;
+    border-bottom: 2px solid var(--brass);
+    transition: color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.text-link:hover {
+    color: var(--navy);
+    transform: translateX(5px);
+}
+
+@media (768px <= width < 1024px) {
+    .background-section {
+        gap: 5%;
+        padding: 70px 5%;
+    }
+
+    .service-photo img {
+        height: 360px;
+    }
+}
+
+@media (width < 768px) {
+    .background-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 60px 6%;
+    }
+
+    .service-photo img {
+        height: auto;
+        max-height: 500px;
+        object-fit: contain;
+    }
+
+    .background-content h2 {
+        letter-spacing: -1px;
+    }
+}
+
+/* ==========================
+   10. Selected Work
+   ========================== */
+
+.selected-work {
+    padding: 90px 8%;
+    background-color: var(--navy);
+    color: var(--ivory);
+}
+
+.selected-work .section-label {
+    color: var(--brass);
+}
+
+.selected-work h2 {
+    font-size: clamp(32px, 4vw, 60px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 20px;
+}
+
+.work-intro {
+    max-width: 650px;
+    color: #c5cdd4;
+    font-size: 17px;
+    margin-bottom: 45px;
+}
+
+.project-row {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    padding: 30px 15px;
+    border-top: 1px solid var(--steel);
+    transition: background-color 0.3s ease,
+                padding 0.3s ease;
+}
+
+.project-row:last-child {
+    border-bottom: 1px solid var(--steel);
+}
+
+.project-row:hover {
+    background-color: var(--steel);
+    padding-left: 25px;
+}
+
+.project-number {
+    color: var(--brass);
+    font-size: 30px;
+    font-weight: bold;
+}
+
+.project-info {
+    flex: 1;
+    min-width: 0;
+}
+
+.project-info h3 {
+    font-size: clamp(20px, 2.5vw, 30px);
+    margin-bottom: 5px;
+}
+
+.project-info p {
+    color: #c5cdd4;
+    font-size: 12px;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    margin-bottom: 0;
+}
+
+.project-arrow {
+    color: var(--brass);
+    font-size: 30px;
+    transition: transform 0.3s ease;
+}
+
+.project-row:hover .project-arrow {
+    transform: translate(4px, -4px);
+}
+
+@media (width < 768px) {
+    .selected-work {
+        padding: 60px 6%;
+    }
+
+    .project-row {
+        gap: 15px;
+        padding: 24px 5px;
+    }
+
+    .project-number {
+        font-size: 22px;
+    }
+
+    .project-info p {
+        font-size: 10px;
+    }
+
+    .project-arrow {
+        font-size: 22px;
+    }
+}
+
+/* ==========================
+   11. Contact Call to Action
+   ========================== */
+
+.connect-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 30px;
+    padding: 60px 8%;
+    background-color: var(--brass);
+    color: var(--navy);
+}
+
+.connect-section .section-label {
+    color: var(--navy);
+}
+
+.connect-section h2 {
+    font-size: clamp(28px, 3.5vw, 48px);
+    line-height: 1.2;
+    margin-bottom: 12px;
+}
+
+.connect-section p {
+    margin-bottom: 0;
+}
+
+.connect-button {
+    display: inline-block;
+    flex-shrink: 0;
+    padding: 16px 28px;
+    background-color: var(--navy);
+    color: var(--ivory);
+    font-weight: bold;
+    border: 2px solid var(--navy);
+    transition: background-color 0.3s ease,
+                color 0.3s ease;
+}
+
+.connect-button:hover {
+    background-color: transparent;
+    color: var(--navy);
+}
+
+@media (width < 768px) {
+    .connect-section {
+        flex-direction: column;
+        align-items: flex-start;
+        padding: 45px 6%;
+    }
+}
+
+/* ==========================
+   12. Interior Page Header
+   ========================== */
+
+.page-intro {
+    padding: 90px 8%;
+    background-color: var(--navy);
+    color: var(--ivory);
+    border-bottom: 5px solid var(--brass);
+}
+
+.page-intro h1 {
+    font-size: clamp(42px, 7vw, 100px);
+    line-height: 1;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+    margin-bottom: 24px;
+}
+
+.page-intro h1 span {
+    color: var(--brass);
+}
+
+.page-description {
+    color: #c5cdd4;
+    font-size: 19px;
+    margin-bottom: 0;
+}
+
+/* ==========================
+   13. Career Timeline
+   ========================== */
+
+.career-section {
+    padding: 90px 8%;
+    background-color: var(--ivory);
+    color: var(--navy);
+}
+
+.career-section h2 {
+    font-size: clamp(30px, 4vw, 55px);
+    line-height: 1.2;
+    letter-spacing: -1px;
+    margin-bottom: 50px;
+}
+
+.career-timeline {
+    max-width: 1100px;
+    margin-left: 25px;
+    border-left: 2px solid var(--brass);
+}
+
+.career-entry {
+    position: relative;
+    padding: 0 0 60px 55px;
+}
+
+.career-entry:last-child {
+    padding-bottom: 0;
+}
+
+.career-marker {
+    position: absolute;
+    top: 0;
+    left: -23px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 44px;
+    height: 44px;
+    background-color: var(--navy);
+    color: var(--brass);
+    font-size: 15px;
+    font-weight: bold;
+}
+
+.career-category {
+    color: #80683c;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+.career-content {
+    padding-bottom: 30px;
+    border-bottom: 1px solid #d3cec4;
+}
+
+.career-content h3 {
+    font-size: clamp(25px, 3vw, 40px);
+    line-height: 1.2;
+    margin-bottom: 8px;
+}
+
+.career-content h4 {
+    color: var(--steel);
+    font-size: 18px;
+    margin: 0 0 20px;
+}
+
+.career-content p:not(.career-category) {
+    max-width: 800px;
+    color: var(--steel);
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+.career-content img {
+    width: 100%;
+    max-width: 400px;
+    height: auto;
+    margin-top: 25px;
+    padding: 10px;
+    border: 1px solid var(--brass);
+}
+
+/* ==========================
+   14. Professional Capabilities
+   ========================== */
+
+.capabilities-section {
+    padding: 80px 8%;
+    background-color: var(--steel);
+    color: var(--ivory);
+}
+
+.capabilities-section .section-label {
+    color: var(--brass);
+}
+
+.capabilities-section h2 {
+    font-size: clamp(30px, 4vw, 50px);
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.capabilities-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.capability {
+    padding: 25px;
+    border-top: 3px solid var(--brass);
+    background-color: var(--navy);
+    transition: transform 0.3s ease;
+}
+
+.capability:hover {
+    transform: translateY(-5px);
+}
+
+.capability span {
+    color: var(--brass);
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.capability h3 {
+    font-size: 25px;
+    margin: 12px 0 20px;
+}
+
+.capability ul {
+    padding-left: 18px;
+    margin-bottom: 0;
+}
+
+.capability li {
+    color: #c5cdd4;
+    margin-bottom: 10px;
+}
+
+.capability li::marker {
+    color: var(--brass);
+}
+
+/* ==========================
+   15. About Page Responsive
+   ========================== */
+
+@media (768px <= width < 1024px) {
+
+    .page-intro,
+    .career-section,
+    .capabilities-section {
+        padding: 65px 5%;
+    }
+
+    .capabilities-grid {
+        gap: 15px;
+    }
+
+    .capability {
+        padding: 18px;
+    }
+}
+
+@media (width < 768px) {
+
+    .page-intro,
+    .career-section,
+    .capabilities-section {
+        padding: 55px 6%;
+    }
+
+    .page-intro h1 {
+        letter-spacing: -1px;
+    }
+
+    .career-timeline {
+        margin-left: 18px;
+    }
+
+    .career-entry {
+        padding-left: 35px;
+        padding-bottom: 40px;
+    }
+
+    .career-marker {
+        width: 34px;
+        height: 34px;
+        left: -18px;
+        font-size: 12px;
+    }
+
+    .capabilities-grid {
+        grid-template-columns: 1fr;
+        gap: 20px;
+    }
+}
+
+/* ==========================
+   16. Project Showcase
+   ========================== */
+
+.project-showcase {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 7%;
+    padding: 90px 8%;
+    background-color: #f4f1ea;
+    color: #101d2b;
+    border-bottom: 1px solid #d3cec4;
+    scroll-margin-top: 30px;
+}
+
+.showcase-alternate {
+    background-color: #e4e0d7;
+}
+
+.showcase-alternate .project-preview {
+    order: -1;
+}
+
+.showcase-number {
+    display: block;
+    color: #80683c;
+    font-size: clamp(60px, 8vw, 110px);
+    font-weight: bold;
+    line-height: 1;
+    letter-spacing: -5px;
+    margin-bottom: 20px;
+}
+
+.showcase-content h2 {
+    color: #101d2b;
+    font-size: clamp(30px, 3.5vw, 52px);
+    line-height: 1.1;
+    letter-spacing: -1px;
+    margin-bottom: 15px;
+}
+
+.project-course {
+    color: #80683c;
+    font-size: 12px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    margin-bottom: 25px;
+}
+
+.showcase-content p:not(.section-label):not(.project-course) {
+    color: #344b5e;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.showcase-content h3 {
+    color: #101d2b;
+    font-size: 20px;
+    margin: 25px 0 10px;
+}
+
+/* Technology Labels */
+
+.technology-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+    padding: 0;
+    margin: 25px 0;
+}
+
+.technology-list li {
+    padding: 7px 12px;
+    border: 1px solid #b69a62;
+    color: #101d2b;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Project Button */
+
+.project-button {
+    display: inline-block;
+    padding: 14px 24px;
+    background-color: #101d2b;
+    color: #f4f1ea;
+    border: 2px solid #101d2b;
+    font-weight: bold;
+    transition: background-color 0.3s ease,
+                color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.project-button:hover {
+    background-color: transparent;
+    color: #101d2b;
+    transform: translateY(-3px);
+}
+
+/* Project Screenshot */
+
+.project-preview {
+    margin: 0;
+    padding: 12px;
+    border: 1px solid #b69a62;
+    background-color: #101d2b;
+    box-shadow: 12px 12px 0 rgba(16, 29, 43, 0.1);
+    transition: transform 0.4s ease;
+}
+
+.project-preview:hover {
+    transform: translateY(-6px);
+}
+
+.project-preview img {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.project-preview figcaption {
+    color: #b69a62;
+    font-size: 11px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 15px 5px 5px;
+}
+
+/* ==========================
+   17. Development Reflection
+   ========================== */
+
+.reflection-section {
+    padding: 90px 8%;
+    background-color: #101d2b;
+    color: #f4f1ea;
+}
+
+.reflection-section .section-label {
+    color: #b69a62;
+}
+
+.reflection-section h2 {
+    font-size: clamp(30px, 4vw, 55px);
+    line-height: 1.2;
+    margin-bottom: 40px;
+}
+
+.reflection-content {
+    display: grid;
+    grid-template-columns: 0.8fr 1.2fr;
+    align-items: start;
+    gap: 7%;
+}
+
+.reflection-content blockquote {
+    margin: 0;
+    padding: 15px 0 15px 25px;
+    border-left: 4px solid #b69a62;
+    color: #b69a62;
+    font-size: clamp(24px, 3vw, 38px);
+    font-weight: bold;
+    line-height: 1.4;
+}
+
+.reflection-content p {
+    color: #c5cdd4;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ==========================
+   18. Projects Page Responsive
+   ========================== */
+
+@media (768px <= width < 1024px) {
+
+    .project-showcase {
+        padding: 65px 5%;
+        gap: 5%;
+    }
+
+    .reflection-section {
+        padding: 65px 5%;
+    }
+
+    .reflection-content {
+        gap: 5%;
+    }
+}
+
+@media (width < 768px) {
+
+    .project-showcase {
+        grid-template-columns: 1fr;
+        gap: 35px;
+        padding: 55px 6%;
+    }
+
+    .showcase-alternate .project-preview {
+        order: 0;
+    }
+
+    .showcase-number {
+        font-size: 65px;
+        letter-spacing: -3px;
+    }
+
+    .project-preview {
+        box-shadow: 6px 6px 0 rgba(16, 29, 43, 0.1);
+    }
+
+    .reflection-section {
+        padding: 55px 6%;
+    }
+
+    .reflection-content {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+}
+
+/* ==========================
+   19. Contact Page
+   ========================== */
+
+.contact-section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 8%;
+    padding: 100px 8%;
+    background-color: #f4f1ea;
+    color: #101d2b;
+}
+
+.contact-introduction h2 {
+    color: #101d2b;
+    font-size: clamp(32px, 4vw, 60px);
+    line-height: 1.1;
+    letter-spacing: -2px;
+    margin-bottom: 25px;
+}
+
+.contact-introduction p:not(.section-label) {
+    color: #344b5e;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* Location and Professional Interests */
+
+.contact-location {
+    margin-top: 35px;
+    padding-left: 20px;
+    border-left: 3px solid #b69a62;
+}
+
+.location-label {
+    display: block;
+    color: #80683c;
+    font-size: 11px;
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+}
+
+.contact-location p {
+    margin-bottom: 20px;
+}
+
+/* Contact Directory */
+
+.contact-directory {
+    border-bottom: 1px solid #b69a62;
+}
+
+.contact-method {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    padding: 30px 15px;
+    border-top: 1px solid #b69a62;
+    color: #101d2b;
+    transition: background-color 0.3s ease,
+                padding 0.3s ease;
+}
+
+.contact-method:hover {
+    background-color: #e4e0d7;
+    padding-left: 25px;
+}
+
+.contact-number {
+    color: #80683c;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.contact-details {
+    flex: 1;
+    min-width: 0;
+}
+
+.contact-details h3 {
+    color: #101d2b;
+    font-size: clamp(22px, 2.5vw, 32px);
+    line-height: 1.2;
+    margin-bottom: 6px;
+}
+
+.contact-details p {
+    color: #344b5e;
+    font-size: 13px;
+    margin-bottom: 0;
+    overflow-wrap: anywhere;
+}
+
+.contact-arrow {
+    color: #80683c;
+    font-size: 28px;
+    transition: transform 0.3s ease;
+}
+
+.contact-method:hover .contact-arrow {
+    transform: translate(4px, -4px);
+}
+
+.contact-method:focus-visible {
+    outline: 2px solid #80683c;
+    outline-offset: 4px;
+}
+
+/* ==========================
+   20. Personal Values
+   ========================== */
+
+.values-section {
+    padding: 90px 8%;
+    background-color: #344b5e;
+    color: #f4f1ea;
+    text-align: center;
+}
+
+.values-section .section-label {
+    color: #b69a62;
+}
+
+.values-section h2 {
+    color: #f4f1ea;
+    font-size: clamp(30px, 4.5vw, 65px);
+    line-height: 1.2;
+    margin-bottom: 25px;
+}
+
+.values-section .section-line {
+    margin: 0 auto 25px;
+}
+
+.values-section p:not(.section-label) {
+    max-width: 700px;
+    margin: 0 auto;
+    color: #c5cdd4;
+    font-size: 17px;
+    line-height: 1.8;
+}
+
+/* ==========================
+   21. Contact Page Responsive
+   ========================== */
+
+@media (768px <= width < 1024px) {
+
+    .contact-section {
+        padding: 65px 5%;
+        gap: 5%;
+    }
+
+    .contact-method {
+        gap: 15px;
+        padding: 25px 10px;
+    }
+
+    .values-section {
+        padding: 65px 5%;
+    }
+}
+
+@media (width < 768px) {
+
+    .contact-section {
+        grid-template-columns: 1fr;
+        gap: 40px;
+        padding: 55px 6%;
+    }
+
+    .contact-introduction h2 {
+        letter-spacing: -1px;
+    }
+
+    .contact-method {
+        gap: 15px;
+        padding: 25px 10px;
+    }
+
+    .contact-number {
+        font-size: 18px;
+    }
+
+    .contact-arrow {
+        font-size: 22px;
+    }
+
+    .values-section {
+        padding: 55px 6%;
+    }
+}
